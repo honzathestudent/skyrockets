@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black">
+
+    <!-- OpenGL Surface View (added programmatically) -->
+
+    <!-- Start Menu -->
+    <LinearLayout
+        android:id="@+id/menuStart"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#DD101020"
+        android:padding="32dp"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚀 SKYROCKETS"
+            android:textSize="48sp"
+            android:textColor="#00BFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3D Space Shooter"
+            android:textSize="18sp"
+            android:textColor="#AAAAAA"
+            android:layout_marginBottom="64dp"/>
+
+        <Button
+            android:id="@+id/btnStartGame"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:text="START GAME"
+            android:textSize="18sp"
+            android:backgroundTint="#00AA55"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:text="EXIT"
+            android:textSize="18sp"
+            android:backgroundTint="#AA3333"/>
+
+    </LinearLayout>
+
+    <!-- Game HUD -->
+    <RelativeLayout
+        android:id="@+id/gameHud"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:visibility="gone">
+
+        <!-- Health Bar -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="❤️"
+                android:textSize="24sp"
+                android:layout_marginEnd="8dp"/>
+
+            <ProgressBar
+                android:id="@+id/healthBar"
+                style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="150dp"
+                android:layout_height="20dp"
+                android:max="100"
+                android:progress="100"
+                android:progressTint="#FF3333"
+                android:progressBackgroundTint="#333333"/>
+
+            <TextView
+                android:id="@+id/healthText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="100"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="8dp"/>
+
+        </LinearLayout>
+
+        <!-- Score -->
+        <TextView
+            android:id="@+id/scoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:text="SCORE: 0"
+            android:textSize="24sp"
+            android:textColor="#FFD700"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+    <!-- Game Over Screen -->
+    <LinearLayout
+        android:id="@+id/menuGameOver"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#DD200010"
+        android:padding="32dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GAME OVER"
+            android:textSize="48sp"
+            android:textColor="#FF4444"
+            android:textStyle="bold"
+            android:layout_marginBottom="32dp"/>
+
+        <TextView
+            android:id="@+id/finalScoreText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SCORE: 0"
+            android:textSize="32sp"
+            android:textColor="#FFD700"
+            android:textStyle="bold"
+            android:layout_marginBottom="64dp"/>
+
+        <Button
+            android:id="@+id/btnRestart"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:text="PLAY AGAIN"
+            android:textSize="18sp"
+            android:backgroundTint="#00AA55"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnMainMenu"
+            android:layout_width="220dp"
+            android:layout_height="56dp"
+            android:text="MAIN MENU"
+            android:textSize="18sp"
+            android:backgroundTint="#555555"/>
+
+    </LinearLayout>
+
+</FrameLayout>
